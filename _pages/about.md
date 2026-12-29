@@ -7,14 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-My name is Ioannis Pavlos Zoulakis and I am an electromagnetic actuator designer, working for Robatech AG in Muri, Aargau, Switzerland. My master studies in electric power conversion field were conducted in Uppsala University (courses) and ETH Zürich (thesis). Furthermore, I keep a bachelor in electrical engineering from Democritus University of Thrace. Heart of my research interests is the multi-objective optimization of power conversion devices (power electronics, electrical motors and actuators) from electromagnetic, thermal and mechanical perspective.
+My name is Ioannis Pavlos Zoulakis and I am an electrical engineer, working for Robatech AG in Muri, Switzerland as an intern. More precisely, I contribute to the optimization of the design and control of the last electromagnetic actuator product of company's portfolio. Before, my master studies in electric power conversion field were conducted in Uppsala University (courses) and ETH Zürich (thesis). While, my bachelor studies took place in my home country, Greece, in the Democritus University of Thrace. Heart of my research interests is the multi-objective optimization of power conversion technology (power electronics, electric motors and actuators) from electromagnetic, thermal and mechanical perspective.
 
 
 Background
 ======
-For my bachelor's degree, I studied electrical and computer engineering at Democritus University of Thrace with a further specialization in electronics. My diploma thesis was conducted under the supervision of Prof. [Georgios Ch. Sirakoulis](https://scholar.google.gr/citations?user=WhBartYAAAAJ&hl=el). Over my bachelor years, I also enjoyed a professional research experience in National Center for Scientific Research [Demokritos](https://www.demokritos.gr/), as also a volunteer respective one in [Democritus Racing Team](https://drt-racing.duth.gr/en/).
+For my bachelor's degree, I studied electrical and computer engineering at Democritus University of Thrace with a further specialization in electronics. My diploma thesis was conducted under the supervision of Prof. [Georgios Ch. Sirakoulis](https://scholar.google.gr/citations?user=WhBartYAAAAJ&hl=el). Over my bachelor years, I also enjoyed a professional research experience in National Center for Scientific Research [Demokritos](https://www.demokritos.gr/).
 
-The first part of my master studies was experienced through courses in the ''All-Electric Propulsion Systems'' programme of Uppsala University (UU). In Uppsala, I was also offered a Teaching Assistant while, I was fortunate enough to work next to [Pedro V. Rodriguez](https://patents.google.com/?inventor=Pedro+Rodriguez) in the context of semester-projects. In the second part of my master studies, I joined as a thesis-member the [High Power Electronics Laboratory](https://hpe.ee.ethz.ch), led by Prof. [Jürgen Biela](https://scholar.google.com/citations?user=NE0nBxoAAAAJ&hl=de), researching towards the thermal modelling of magnetic cores.
+After that, the first part of my master studies was experienced through courses in the ''All-Electric Propulsion Systems'' programme of Uppsala University (UU). In Uppsala, I was also offered a Teaching Assistant position while, I was fortunate enough to work next to [Pedro V. Rodriguez](https://patents.google.com/?inventor=Pedro+Rodriguez) in the context of semester-projects. In the second part of my master studies, I was enrolled in ETH Zürich and joined as a thesis-member the [High Power Electronics Laboratory](https://hpe.ee.ethz.ch), led by Prof. [Jürgen Biela](https://scholar.google.com/citations?user=NE0nBxoAAAAJ&hl=de), researching towards the thermal modelling of power magnetic cores.
 
 Academic Services
 ======
@@ -43,14 +43,13 @@ Education
 Notable Projects
 ======
 * Development of 1D/2D thermal models for predicting the temperature distribution/hotspots in magnetic cores
-* Control of a hardware setup (waveform generator-power amplifier-climate chamber-data loggers) for measuring the surface temperature of toroidal magnetic cores over excitation periods
-* Characterization of ferrite, powder and nanocrystalline cores by using B-H analyzer
+* Control of a setup (waveform generator, power amplifier, climate chamber and data loggers) for measuring core temperatures
+* Characterization of ferrite, powder and nanocrystalline cores in a B-H analyzer
 * Development of thermal networks (inspired by the lumped-capacitance method) for magnetic materials
-* Design of 5 and 9-level cascaded H-bridge marine power inverters of power output up to 27 kW
-* Electromagnetic, thermal and mechanical multiphysics optimization of a 400 V / 300 A EV traction motor for 100 Nm at 4,000 rpm
-* FPGA-based control of a 48 V BLDC motor using PWM and FOC
-* Design, realization and bench-testing of a single-phase 15 VDC input source full-bridge inverter
-* Design of one RC-thevenin equivalent circuit for a kalman filter of a BMS 
+* Design of multilevel cascaded H-bridge marine power inverters with 27kW output power
+* Multi-objective optimization of a 400V/300A EV traction motor for 100 Nm at 4,000 rpm
+* FPGA-based control of a 48V BLDC motor using PWM and FOC
+* Design, realization and bench-testing of a single-phase 15VDC input source full-bridge inverter
 
 Contact
 ------
